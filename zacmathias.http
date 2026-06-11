@@ -1,0 +1,6 @@
+@zacmathias_HostAddress = http://localhost:5234
+
+GET {{zacmathias_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
